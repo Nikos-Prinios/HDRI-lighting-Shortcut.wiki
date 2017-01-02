@@ -6,9 +6,9 @@
 
 ## Installation
 
-* Download the latest version of "HDRI-lighting-shortcut" from the link above.
-* Open Blender and go to File » User Preferences » Add-ons
-* Click Install from File, navigate to the downloaded .zip (probably in your download folder), click Install from File.
+* Download the latest version of "HDRI-lighting-shortcut".
+* Open Blender and go to File > User Preferences > Add-ons
+* Navigate to the downloaded .zip (probably in your download folder), click Install from File.
 * Activate the add-on by ticking the box (on the left side of the add-on's#  name).
 * Click Save User Settings if you wish the add-on to be enabled by default.
 
