@@ -15,7 +15,7 @@
 > **Optional** : Click on the expanding arrow to display the additional add-on information and preferences. In Preferences, pick your HDRI files folder. This way, you won't have to browse back to it in the future.
 
 ### Usage (basic)
-![](https://github.com/Nikos-Prinios/HDRI-lighting-Shortcut/blob/master/UI.png)
+![](https://github.com/Nikos-Prinios/HDRI-lighting-Shortcut/blob/master/UI.jpg)
 
 In the Properties panel, click on the World tab and scroll down to HDRI-Lighting-Shortcut. Click on <b>"Load image"</b> and browse to a .HDR, .EXR (or .jpg and .png) file. The add-on will create a new world with a node setup. 
 
