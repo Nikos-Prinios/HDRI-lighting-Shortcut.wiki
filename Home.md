@@ -45,6 +45,7 @@ If most of these settings are self-explanatory, the two last ones deserve few wo
 * Blur : Add a gaussian blur filter to your HDRI image.
 
 ### Release Notes
+1.3.2 - The code has been kindly updated for Blender 2.8 by Riccardo Giovanetti
 
 1.3.2 – Fixed some bugs
 
